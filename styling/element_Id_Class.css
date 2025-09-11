@@ -1,0 +1,11 @@
+h1{
+    color: gray;;
+}
+#style1{
+    border: 1px solid black;
+}
+
+.style2{
+    background-color: aquamarine;
+    padding: 40px;
+}
