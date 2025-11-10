@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transitions</title>
+    <style>
+        div{
+            width: 200px;
+            height: 200px;
+            border: 1px solid black;
+            font-size: 40px;
+        }
+        .with{
+            background-color: aqua;
+        }
+        .without{
+            background-color: brown;
+          /*  transition: all 2s ease;*/
+            transition-duration: 2s;
+            transition-property: all;
+            transition-timing-function: ease;
+            transition-delay: 1s;
+        }
+        .with:hover{
+            background-color: blue;
+            transform: rotate(180deg);
+            width: 400px;
+            height: 400px;
+        }
+        .without:hover{
+            background-color: rgb(87, 133, 19);
+        }
+    </style>
+</head>
+<body>
+    <div class="with">With</div>
+    <div class="without">Without</div>
+</body>
+</html>

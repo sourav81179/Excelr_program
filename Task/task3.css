@@ -1,0 +1,17 @@
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-size: 36px;
+    color: darkblue;
+    text-align: center;
+}
+
+p {
+    font-size: 18px;
+    color: green;
+    text-align: justify;
+}

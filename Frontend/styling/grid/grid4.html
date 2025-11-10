@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Task4</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-areas: "navbar navbar navbar navbar navbar"
+                                  "section section section article1 article1"
+                                  "section section section article2 article2"
+                                  "footer footer footer footer footer";
+            border: 1px solid black;
+            min-height: 100vh;
+            gap: 10px;
+
+        }
+        .navbar{
+            background-color: red;
+            grid-area: navbar;
+        }
+        .section{
+            background-color: rgb(247, 0, 255);
+            grid-area: section;
+
+        }
+        .article1{
+            background-color: blue;
+            grid-area: article1;
+        }
+        .article2{
+            background-color: aquamarine;
+             grid-area: article2;
+        }
+        .footer{
+            background-color: rgb(86, 162, 18);
+            grid-area: footer;
+        }
+        .container>div{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 40px;
+            font-weight: bolder;
+            font-family:inherit;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">navbar</div>
+        <div class="section">section</div>
+        <div class="article1">article1</div>
+        <div class="article2">article2</div>
+        <div class="footer">footer</div>
+    </div>
+</body>
+</html>

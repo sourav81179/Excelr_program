@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>boxmodel</title>
+    <style>
+        #box1{
+            background-color: aquamarine;
+            width: 200px;
+            height: 50px;
+           /* border: 1px solid black; shorthand property/structure */
+            border-style: solid;
+            border-color: black;
+            border-width: 1px;
+           /* padding: 20px; */
+            margin: 30px;
+            /* box-size:content-box;---default */
+            box-sizing: border-box;
+
+          /* padding: 10px 20px px 15px; /* top  right bottom left */
+          padding: 10px 20px; /* vertical */ 
+           /* padding:20px ; for ll sides */
+        }
+        img{
+            width: 300px;
+            height: 200px;
+        }
+    </style>
+</head>
+<body>
+    <h1><u>Box Model </u></h1>
+    <blockquote>
+        <p>Box model is a layout models for HTML elements</p>
+        <p>Which describe the content,  model is a second layout model for  Html elements</p>
+<img src="image.png" alt="">
+    </blockquote>
+    <hr>
+    <h2><U>Content</U></h2>
+    <blockquote>
+        <p>the content area is where the next and images and videos appearance</p>
+    </blockquote>
+    <blockquote>
+        <p> The padding area is the space between the conntent and the border</p>
+        <p>To  change the padding, use the padding property inn the CSS</p>
+        <pre>
+            <blockquote>
+            
+             #box1{ 
+                border:1px solid blacks; /*shorthand property/structure */
+                border-style:solid;
+                border-color:black;
+                border-width:1px:
+             
+        </pre>
+        </blockquote>
+            <blockquote>
+                padding:20px; /* for all sides */
+                padding"10px 20px /* vertical horizantal */
+                padding:10px 20px 5px 15px; /* top right bottomm left */
+                padding-right:20px;
+                padding-left:10px;
+                padding-top:15px;
+                padding-botttom:5px;
+             }
+
+       
+    </blockquote>
+     #box1{
+                margin:30px;
+     }
+     <pre>
+        <blockquote>
+            <p>content box-width and height includes comntent only</p>
+            <p>borderbox-width and height includes padding and border</p>
+        </blockquote>
+     </pre>
+    <blockquote>
+        <pre>
+            #box{
+                width:200px;
+                height:100px;
+                padding:20px:
+                border:4px;
+                box-sizing:content-box /* total width= 200+20+20+4+4=248px,total height=100+20+20+4+4=148px */
+                box-sizing:content-box; /* total width=200px, total height=100px */
+
+            }
+        </pre>
+    </blockquote>
+  <!--  <h1 id="box1">Box Model</h1>-->
+   <!-- <h1 id="box1">Box Model</h1>-->
+</body>
+</html>

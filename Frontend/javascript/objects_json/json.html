@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function fetchData(){
+            let result=fetch("https://jsonexamples.com/products");
+            console.log(result);
+            result.then(
+                (res)=>{
+                   console.log(res);
+                   let data=res.json()
+                   console.log(data);
+                }
+            ).then(
+                (data)=>{
+                    console.log(data);
+                }
+            )
+    
+        }
+    fetchData(); {
+
+        fetch("https://jsonexamples.com/products")
+        .then((res) => {
+            return res.json();
+
+        })
+        .then((res) => {
+            console.log(res);
+            let data=res.products;
+            for(let i=0;i<data.length;i++){
+                document.write(data[i].title+" <br>");
+            }
+        });
+    }
+    fetchData();
+    </script>
+</body>
+</html>

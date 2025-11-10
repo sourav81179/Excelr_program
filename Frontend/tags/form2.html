@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form2 Task</title>
+    <style>
+        form{
+            width:500px;
+            border:1px solid black;
+            background: linear-gradient(to left, green,gold);
+        }
+        input[type="text"],input[type="number"]{
+            background-color: lightblue;
+            padding: 2px;
+            border: none;
+            display: inline;
+            width: 400px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <form action="#">
+        <fieldset>
+            <legend>Basic Details</legend>
+        
+        <label for="Name">Name : </label>
+        <input type="text" id="name"placeholder="Enter Your Name"> <br></br>
+
+        <label for="fname">Father Name : </label>
+        <input type="text" id="name"placeholder="Enter Your Father Name"> <br></br>
+
+        <label for="mname"> Mother Name : </label>
+        <input type="text" id="name"placeholder="Enter Your Name"> <br></br>
+
+        <label for="age"> Age : </label>
+        <input type="Number" id="Age"  placeholder="Enter Your Age" min="18" max="30"> <br></br>
+
+        <label for="gender">Gender : </label>
+        <input type="radio" id="gender" name="gender" value="male">Male
+        <input type="radio" id="gender" name="gender" value="female">Female
+        <input type="radio" id="gender" name="gender" value="other">Other
+        <br></br>
+        <label for="profile">profile : </label>
+        <input type="file" id="profile" name="profile" accept="image/*"/>
+        </fieldset>
+        <fieldset>
+            <legend>Contact Details</legend>
+            <label for="email">Email : </label>
+            <input type="email" id="email" name="email" placeholder="Enter Your Email"><br></br>
+
+            <label for="phone">Phone : </label>
+            <input type="phone" id="phone" name="phone" placeholder="Enter Your Phone Nummber"><br></br>
+
+            <label for="address">Address : </label>
+            <textarea name="address" id="address" cols="25" row="5"></textarea><br></br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Choice and preferences</legend>
+            <label for="lang">Language : </label>
+            <input type="checkbox" id="lang" name="lang" value="java">JAVA
+            <input type="checkbox" id="lang" name="lang" value="python">PYTHON
+            <input type="checkbox" id="lang" name="lang" value="javascript">JAVASCRIPT
+            <input type="checkbox" id="lang" name="lang" value="c++" disabled>C++
+
+
+            <label for="food">Favorite Food : </label>
+            <select name="food" id="food" multiple>
+                <option value="">----select food----</option>
+                <optgroup label="Tiffins">
+                    <option value="upma" selected>UPMA</option>
+                    <potion value="dosa">Dosa</potion>
+                    <option value="idli">IDLI</option>
+                    <opyion value="vada">VADA</opyion>
+                </optgroup>
+                <optgroup label="Non Veg">
+                    <option value="briyani">BRIYANI</option>
+                    <option value="chicken">CHICKEN</option>
+                    <option value="fish">FISH</option>
+                    </optgroup>
+                   
+
+
+            </select>
+            </fieldset>
+
+       <!-- <button type="submit">Submit</button>
+        <button type="reset">Reset</button>!-->
+        <input type="submit" value="submit">
+        <input type="reset" value="reset">
+    </form>
+</body>
+</html>
